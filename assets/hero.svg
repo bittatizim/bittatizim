@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Asliddin Jonimqulov — full-stack developer, founder of BittaTizim">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b1119"/>
+      <stop offset=".55" stop-color="#101c2c"/>
+      <stop offset="1" stop-color="#0b1119"/>
+    </linearGradient>
+
+    <radialGradient id="glow1" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2f81f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8250df" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8250df" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="shine" gradientUnits="objectBoundingBox" x1="-1.1" y1="0" x2="0.1" y2="0">
+      <stop offset="0" stop-color="#8fd0ff" stop-opacity="0"/>
+      <stop offset=".42" stop-color="#8fd0ff" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity=".92"/>
+      <stop offset=".58" stop-color="#8fd0ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#8fd0ff" stop-opacity="0"/>
+      <animate attributeName="x1" dur="9s" repeatCount="indefinite" values="-1.1;1.15;1.15" keyTimes="0;0.3;1"/>
+      <animate attributeName="x2" dur="9s" repeatCount="indefinite" values="0.1;2.35;2.35" keyTimes="0;0.3;1"/>
+    </linearGradient>
+
+    <linearGradient id="hairline" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#2f81f7" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#2f81f7" stop-opacity=".9"/>
+      <stop offset=".75" stop-color="#8250df" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#8250df" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <ellipse cx="120" cy="0" rx="420" ry="260" fill="url(#glow1)"/>
+    <ellipse cx="1100" cy="300" rx="420" ry="260" fill="url(#glow2)"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#hairline)"/>
+
+    <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">
+      <text x="72" y="80" font-size="17" font-weight="600" letter-spacing="5" fill="#6e7681">FULL-STACK DEVELOPER</text>
+
+      <text x="70" y="156" font-size="60" font-weight="700" letter-spacing="-0.4" fill="#e6edf3">Asliddin Jonimqulov</text>
+      <text x="70" y="156" font-size="60" font-weight="700" letter-spacing="-0.4" fill="url(#shine)">Asliddin Jonimqulov</text>
+
+      <text x="72" y="200" font-size="21" fill="#9198a1">Founder of BittaTizim · web applications, Telegram bots and desktop products</text>
+
+      <text x="72" y="248" font-size="16" fill="#6e7681">Python · FastAPI · PostgreSQL · React · TypeScript · Tauri · Docker</text>
+    </g>
+
+    <text x="1128" y="248" text-anchor="end" font-size="14" fill="#484f58" letter-spacing="3"
+          font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif">TASHKENT, UZ</text>
+  </g>
+</svg>
