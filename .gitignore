@@ -1,0 +1,29 @@
+# This repository is mirrored to a PUBLIC repository.
+# Anything committed here becomes visible to everyone, permanently.
+
+# credentials and keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*_rsa
+*.ppk
+secrets*
+*.secret
+
+# tokens and local config
+.netrc
+.git-credentials
+*.local.*
+config.local.*
+
+# editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
